@@ -1,9 +1,10 @@
 Package: gpupfp
-Version: 1
+Version: 0.1.0
 Section: utils
 Priority: optional
 Architecture: all
-Depends: python3, python3-gi, gir1.2-gtk-4.0, policykit-1, system76-power
-Dev: Chienoki Zhu
-Description: GPU manager that's GTK4 GUI based for any popos users that runs 24.04 version
-Maintainer: Dev <dev@example.com>
+Maintainer: Chienoki Zhu <zhu1044934018@gmail.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gtk-4.0, gir1.2-ayatanaappindicator3-0.1, policykit-1, system76-power
+Description: GTK4 GUI-based GPU profiles manager for Pop!_OS 24.04
+ Includes a COSMIC Panel tray helper for switching GPU profiles via
+ system76-power.
