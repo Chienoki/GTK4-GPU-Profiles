@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=GPU Profiles Tray
+Comment=Top bar GPU profile switcher using system76-power
+Exec=/usr/bin/gpupfp-tray
+Icon=video-display
+Terminal=false
+X-GNOME-Autostart-enabled=true
+Categories=System;Utility;
