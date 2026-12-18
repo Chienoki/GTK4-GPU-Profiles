@@ -21,10 +21,6 @@ def set_mode(_widget, mode):
     subprocess.Popen(["pkexec", "system76-power", "graphics", mode])
 
 
-def open_main_window(_widget):
-    subprocess.Popen(["gpupfp"])
-
-
 def build_menu():
     menu = Gtk.Menu()
 
@@ -40,9 +36,6 @@ def build_menu():
 
     menu.append(Gtk.SeparatorMenuItem())
 
-    open_item = Gtk.MenuItem(label="Open GPU Profiles")
-    open_item.connect("activate", open_main_window)
-    menu.append(open_item)
 
     quit_item = Gtk.MenuItem(label="Quit Tray")
     quit_item.connect("activate", Gtk.main_quit)
