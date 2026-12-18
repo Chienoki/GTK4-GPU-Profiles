@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=GPU Profiles
+Comment=Switch NVIDIA GPU profiles via system76-power
+Exec=/usr/bin/gpupfp
+Icon=video-display
+Terminal=false
+Type=Application
+Categories=System;Settings;
+StartupWMClass=gpupfp

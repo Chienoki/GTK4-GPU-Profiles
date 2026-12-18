@@ -1,0 +1,3 @@
+*.deb
+gpupfp-pkg/
+__pycache__/
